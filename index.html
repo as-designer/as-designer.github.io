@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="Akshar Singh — developer, builder, and co-founder of DeepIgnite. Explore projects in software, developer tools, and programming languages.">
+  <title>Akshar Singh — Developer & Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Akshar Singh home"><span class="brand-mark">a.</span><span>akshar<span class="muted">/</span>dev</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#stack">Toolkit</a>
+      <a href="#contact" class="nav-contact">Let's connect <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> DEVELOPER · BUILDER · CURIOUS MIND</div>
+        <h1>Turning ideas<br>into <span class="gradient-text">things that work.</span></h1>
+        <p class="hero-lede">Hey, I'm <strong>Akshar Singh</strong> — a developer who enjoys building useful software, experimenting with ideas, and learning by making.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work <span>↓</span></a>
+          <a class="button button-quiet" href="https://github.com/as-designer" target="_blank" rel="noreferrer">GitHub profile <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span>BASED IN INDIA</span><span class="meta-line"></span><span>BUILDING WITH CURIOSITY</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative developer workspace illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="art-core"><span class="core-bracket">&lt;</span><span class="core-name">a<span>.</span></span><span class="core-bracket">/&gt;</span></div>
+        <div class="float-card card-code"><span class="card-label">CURRENT MODE</span><strong>build<span class="cursor">_</span></strong><span class="card-sub">think · make · improve</span></div>
+        <div class="float-card card-tag"><span class="tiny-dot"></span> OPEN TO IDEAS</div>
+        <div class="art-cross cross-one">✳</div><div class="art-cross cross-two">✳</div>
+      </div>
+      <a class="scroll-cue" href="#work"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section-wrap work-section" id="work">
+      <div class="section-heading">
+        <div><div class="eyebrow">01 / SELECTED WORK</div><h2>Things I've <span class="gradient-text">built.</span></h2></div>
+        <p>A collection of experiments, tools, and projects<br class="desktop-only"> I've worked on across different technologies.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-featured">
+          <div class="project-top"><span class="project-index">01</span><span class="project-type">SECURITY TOOL</span><span class="project-arrow">↗</span></div>
+          <div class="project-visual leak-visual"><div class="shield-shape">✓</div><div class="visual-lines"><i></i><i></i><i></i><i></i></div><span class="visual-caption">CHECK · UNDERSTAND · PROTECT</span></div>
+          <div class="project-info"><h3>LeakGuard</h3><p>A breach-exposure checker that helps people understand whether identifiers may appear in known data breaches, with practical safety guidance.</p><div class="tags"><span>JavaScript</span><span>Node.js</span><span>Security</span></div><a class="text-link" href="https://leakguard-zd9y.onrender.com" target="_blank" rel="noreferrer">View live project <span>↗</span></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-index">02</span><span class="project-type">PROGRAMMING LANGUAGE</span><span class="project-arrow">↗</span></div>
+          <div class="project-visual acai-visual"><div class="acai-symbol">a<span>c</span>ai<span class="acai-period">.</span></div><div class="code-pill">show "Hello, world!"</div><span class="visual-caption">A LANGUAGE FOR HUMANS</span></div>
+          <div class="project-info"><h3>Acai Language</h3><p>A human-friendly programming language with conversational and symbolic syntax, built around a custom .NET interpreter and an experimental native compiler.</p><div class="tags"><span>C#</span><span>.NET</span><span>Language Design</span></div><a class="text-link" href="https://github.com/acai-lang/acai-language" target="_blank" rel="noreferrer">Explore repository <span>↗</span></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-index">03</span><span class="project-type">DEVELOPER TOOL</span><span class="project-arrow">↗</span></div>
+          <div class="project-visual cacher-visual"><div class="cube"><span>AI</span></div><div class="cache-label">CACHE HIT <b>✓</b></div><span class="visual-caption">LESS WAITING · FASTER CI</span></div>
+          <div class="project-info"><h3>AI Model Cacher</h3><p>A GitHub Action that downloads, hashes, and caches AI model weights to reduce repeated downloads in CI workflows.</p><div class="tags"><span>GitHub Actions</span><span>YAML</span><span>CI/CD</span></div><a class="text-link" href="https://github.com/as-designer/ai-model-cacher" target="_blank" rel="noreferrer">Explore repository <span>↗</span></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-index">04</span><span class="project-type">WEB GAME</span><span class="project-arrow">↗</span></div>
+          <div class="project-visual game-visual"><div class="game-board"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="visual-caption">SMALL GAMES · BIG LOGIC</span></div>
+          <div class="project-info"><h3>Browser Games</h3><p>Small interactive game projects built for the web, including classic board-game experiences made with vanilla front-end technologies.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="text-link" href="https://github.com/as-designer?tab=repositories" target="_blank" rel="noreferrer">Browse game repos <span>↗</span></a></div>
+        </article>
+      </div>
+      <div class="more-work"><span>MORE EXPERIMENTS & OPEN-SOURCE WORK</span><a href="https://github.com/as-designer?tab=repositories" target="_blank" rel="noreferrer">Browse all repositories ↗</a></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="section-wrap about-layout">
+        <div><div class="eyebrow">02 / A LITTLE ABOUT ME</div><h2>Curiosity is my<br><span class="gradient-text">favourite tool.</span></h2></div>
+        <div class="about-copy">
+          <p>I like exploring how software works — from small web experiences to developer tools and programming language ideas. I learn by building, testing, breaking things, and improving them.</p>
+          <p>I'm also a co-founder of <a href="https://github.com/deepignite" target="_blank" rel="noreferrer">DeepIgnite</a>, an open-source-focused team creating software and sharing projects.</p>
+          <div class="affiliations">
+            <a href="https://github.com/deepignite" target="_blank" rel="noreferrer"><span class="affiliation-icon">D</span><span><b>DeepIgnite</b><small>Co-founder · Open source</small></span><span class="affiliation-arrow">↗</span></a>
+            <a href="https://github.com/acai-lang" target="_blank" rel="noreferrer"><span class="affiliation-icon acai-icon">a</span><span><b>Acai Language</b><small>Creator · Programming language</small></span><span class="affiliation-arrow">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap toolkit-section" id="stack">
+      <div class="section-heading">
+        <div><div class="eyebrow">03 / TOOLKIT</div><h2>What I work <span class="gradient-text">with.</span></h2></div>
+        <p>Technologies I've used while bringing<br class="desktop-only"> ideas to life.</p>
+      </div>
+      <div class="toolkit-grid">
+        <div class="tool-group"><span class="tool-number">01</span><h3>WEB</h3><div class="tool-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span></div></div>
+        <div class="tool-group"><span class="tool-number">02</span><h3>LANGUAGES</h3><div class="tool-list"><span>C#</span><span>C++</span><span>Dart</span></div></div>
+        <div class="tool-group"><span class="tool-number">03</span><h3>TOOLS & PLATFORMS</h3><div class="tool-list"><span>Git & GitHub</span><span>.NET</span><span>GitHub Actions</span><span>Render</span></div></div>
+      </div>
+      <p class="toolkit-note">A growing toolkit — always learning something new.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-inner">
+        <div class="eyebrow">04 / GET IN TOUCH</div>
+        <h2>Have an idea?<br><span class="gradient-text">Let's build something.</span></h2>
+        <p>I'm always interested in interesting projects, open-source ideas, and conversations about technology.</p>
+        <a class="button button-primary" href="https://github.com/as-designer" target="_blank" rel="noreferrer">Find me on GitHub <span>↗</span></a>
+        <div class="contact-links"><a href="https://github.com/as-designer" target="_blank" rel="noreferrer">PERSONAL GITHUB ↗</a><a href="https://github.com/deepignite" target="_blank" rel="noreferrer">DEEPIGNITE ↗</a><a href="https://github.com/acai-lang" target="_blank" rel="noreferrer">ACAI LANGUAGE ↗</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">a.</span><span>akshar<span class="muted">/</span>dev</span></a><span>DESIGNED & BUILT WITH CURIOSITY.</span><span>© <span id="year"></span> AKSHAR SINGH</span></footer>
+</body>
+</html>
